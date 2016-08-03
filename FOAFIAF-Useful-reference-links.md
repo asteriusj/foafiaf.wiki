@@ -32,7 +32,7 @@ http://lov.okfn.org/dataset/lov/vocabs/dbpedia-owl
 http://dbpedia.org/ontology/
 http://mappings.dbpedia.org/server/ontology/classes/
 	    
-### 	    
+### Other	    
 http://vocab.ox.ac.uk/foaf
 
 ### 	    
