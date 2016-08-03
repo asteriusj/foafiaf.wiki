@@ -20,34 +20,50 @@ __FOAFIAF__: Friend Of A Friend Is A Friend - A community network mapping capabi
 ## Capability Enabling Features
 _The strategy objective is to develop and devliver software tools that enable community members to currate, organize and discover relationships from social graph data_
 
-## Gathering Data
+## Gather Data
 _Gather & Organize Data from many sources for community benefit_
 
 ### Data Collection
 Data Collection of knowledge management elements of community entities and their relationships
 
-#### Capture Projects and Tasks
+Effectively collect data elements of community entities and their relationships. 
+Increase source of information and capacity to capture new community data.
+
+#### Capture Stakeholder Roles, Entities, Commitments
+Collect confirmation of shared values in conversations and meetings with graph entities
+
+#### Import CRM Linked Data
+Ability to import sheets of contact data from CRM and import them into Network Map as translated LInked Data Datasets
+* Ability to import a CSV file of predefined CRM contact data elements
+* Ability to convert CSV file data into Linked Data triples with contact element, relationship and related element
+
+### Export Contacts from CRM
+Ability to manage network entity data in CRM and export contact list sheets
+
+### Export Projects and Tasks from PM System
+
+### Import Projects and Tasks from CSV
+Ability to import sheets of projects an tasks into the Network Map as translated LInked Data datasets
 * Ability to add project and task data as Linked Data entities (ala timetonote)
 * Ability to add projects and tasks as related Linked Data entities with social graph entities
 
-#### Capture Issues and Activites
-* Ability to add issue and issue activity data as Linked Data entities
-* Ability to add issues as related Linked Data entities with social graph entities
-
 #### Capture Notes and Assign Tags
+Capture Notes from Members related to entities and attached to social graph elements
 * Ability to add notes and tag data data as Linked Data entities (ala timetonote)
 * Ability to add notes and tags as related Linked Data entities with social graph entities
 
 #### Capture Meetings and Events
+Ability to add meeting and events as Linked Data elements with location and date and time. Add Calendar Events as Linked Data.
 * Ability to add calendar event data as Linked Data entities (ala timetonote)
 * Ability to add Linked Data relationships for calendar event with social graph entities
 
-#### Import CRM Linked Data
-* Ability to import a CSV file of predefined CRM contact data elements
-* Ability to convert CSV file data into Linked Data triples with contact element, relationship and related element
+#### Capture Issues and Activities
+Collect issues and activities attached to contacts and organizations in the network. Have form based review and append of projects and tasks (ala timetonote) attached to contacts and organizations in the network.
+* Ability to add issue and issue activity data as Linked Data entities
+* Ability to add issues as related Linked Data entities with social graph entities
 
 #### Update FOAF Profiles
-
+Ability to enable contacts to view and update their CRM data and FOAF profile, determine what is published or not
 
 ### Data Organization
 Data organization usually happens based on certain rules. These rules are defined by the organization.
