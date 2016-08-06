@@ -1,5 +1,9 @@
 # Useful tools and references
 
+## Open Linked Data
+http://linkeddata.org/faq
+http://www.linkeddatatools.com/
+
 ## RDF Validator and Converter
 http://rdfvalidator.mybluemix.net/
 
