@@ -4,14 +4,12 @@
 http://linkeddata.org/faq
 http://www.linkeddatatools.com/
 
-## RDF Validator and Converter
+## RDF Validator Converters Convertors
 http://rdfvalidator.mybluemix.net/
+http://rdf-translator.appspot.com/
 
 ## JSON-LD Playground
 http://json-ld.org/playground/
-
-## RDF Translator
-http://rdf-translator.appspot.com/
 
 ## WebVowl
 http://vowl.visualdataweb.org/webvowl.html
