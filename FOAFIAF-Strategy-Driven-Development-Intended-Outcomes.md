@@ -102,23 +102,37 @@ _Summarize & Analyse Information to Share with each other_
 ### Information Summarization
 The information is summarized in order to take the essence of it. 
 
-#### Publish Community Contacts Directory
-
-#### Publish Community Organization Chart
-
-#### Flexible Reporting Tool
-
 #### Web and Mobile Assessibility
 Users have ability for the Website to be Accessible Both for People with Disabilities and for Users of Mobile Devices
+* Ability to use a Mobile First HTML, CSS, and JS framework for developing responsive web applications
 * Ability to use websites and applications more accessible to people with disabilities when they are using mobile phones including people using a broad range of devices by adherence and support of Mobile Web Best Practices (MWBP)
 * Ability to adhere to and support the Americans with Disabilities Act and Section 508 of the Rehabilitation Act Amendments of 1998 Requirements and Responsibilities
+
+#### Searchable Community Contacts Directory
+The user has access to community entities via searchable directory contact lists
+* Ability to view events and activities are they relate to programs and initiative
+
+#### Summarize Community Contacts Directory
+Understand community entity contact information as directory listings
+
+#### Summarize Community Organization Hierarchy
+Understand community entity relationship as organizational hierarchies
+* Ability to view projects and tasks in relation to nodes, orgs and contacts
+* Ability to view details of a single entity including properties, relationships, categories and tags
 
 #### Multichannel Publish  & Subscribe
 Users have ability to Extend to mobile devices is critical. Subscribing to published data elements to have info reflected to device.
 * Ability to subscribe to contact directory as vCard
 * Ability to Subscribe to Calendar Events as iCal
 * Ability to Publish vCard for contacts and directories
-* Ability \Publish iCal for events and calendars
+* Ability  to Publish iCal for events and calendars
+
+#### Flexible Reporting Tool
+
+#### Activity and Action Measurement
+Instrument, gather, store, interpret and use customer level data
+* Ability to gather enough data at the customer level to see interactions so we can tailor next best messages by understanding customer journey patterns 
+
 
 ### Information Analysis
 Information Analysis - the information is analyzed in order to find the relationships, redundancies and patterns.
