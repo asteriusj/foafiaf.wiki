@@ -151,40 +151,53 @@ Users have ability to access graphic representation of community Linked Data, re
 * Ability to visualize nodes for FOAF class things represented by icons
 * Ability to visualize nodes for FOAF property things represented as text
 * Ability to visualize edges that connect nodes for RDF predicates as links
-* Ability to visualize RDF graph Subject and Predicate as nodes
-* Ability to visualize DRF graph Predicate as edges
+* Ability to visualize RDF graph Subject and Object as nodes
+* Ability to visualize RDF graph Predicate as edges
 
 #### View Linked Data Details
 The user has ability to select an individual Linked Data item in visualization and view the items details, properties and values
 * Ability to select an individual Linked Data item from graph or list visualization
-* Ability to view detailed list of properies and values of a Linked Data item
-* Ability to display node element in  detail when selected by user
+* Ability to view detailed list of properties and values of a Linked Data item
+* Ability to display node element in detail when selected by user
+
+#### Compare Linked Data Details
+* Ability to view side by side comparisons on entities and details of properties, relationship, categories and tags (ala LinkedIn Job Match)
 
 
 ## Using Knowledge
 _Synthesize & Discover Knowledge to collaborate and engage_
 
 ### Knowledge Synthesis
-Knowledge Synthesis where information becomes knowledge. The results of analysis (usually the reports) are combined together to derive various concepts and artefacts
+Transform information to become knowledge. The results of analysis are combined together to derive various concepts and artifacts
 
 #### Use and Append
+Access information about entities and append new information
+* Ability to append skills and interest and other properties to persons
+* Ability to append services, roles, projects and other properties to organizations
+* Ability to assign access privileges and permissions to appended data
+
 #### Relationship Decision Support
+
 #### Extend and Compare
 Be able to upload my contact list to CRM, have map sugegst contacts in CRM that I should connect with (also LinkedIn, Twitter, Facebook, etc)
 
 
 ### Knowledge Discovery
-Network analysis knowlwdge discovery methodology to analyze the relationship among nodes (e.g., people)
+Network analysis knowledge discovery methodology to analyze the relationship among nodes (e.g., people)
 
 #### Interactive Navigation
 * Ability to display node detail when selected by user
 * Ability to show edges and 1 level connected nodes for node selected
-* Ability to show 1 + n level connectections baased upon configuration of n degrees
+* Ability to show 1 + n level connections baaed upon configuration of n degrees
 
-#### Follow and Retrieve
+#### Traverse and Retrieve
 * Ability to retrieve graphs via URI when needed by user actions
 * Ability to store new RDF datasets in memory when retrieve via URI
 
-#### Affitnity Impact Analysis
-* Ability to understand ptential impact of a change in relationships (ala iServer)
-* Ability to view relationsship degrees of seperation from a starting node (ala 6 Degrees)
+#### Semantic Search
+Query the available Linked Data via SPARQL to return new knowledge
+
+#### Affinity Impact Analysis
+Ability to view degrees of separation of entities 
+* Ability to understand potential impact of a change in relationships (ala iServer)
+* Ability to view relationship degrees of separation from a starting node (ala 6 Degrees)
