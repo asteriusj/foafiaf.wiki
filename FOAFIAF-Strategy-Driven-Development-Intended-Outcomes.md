@@ -201,3 +201,21 @@ Query the available Linked Data via SPARQL to return new knowledge
 Ability to view degrees of separation of entities 
 * Ability to understand potential impact of a change in relationships (ala iServer)
 * Ability to view relationship degrees of separation from a starting node (ala 6 Degrees)
+
+# Facilitate / Support
+Leverage Best Practices and Tools to Facilitate and Support Effective Community Engagement
+
+### Processes & Tools
+#### Consistent and Measurable Network Map Processes
+#### Social Graph Enabling Capability for Community Network Map
+
+### Configuration and Management
+
+#### Manage Access Privileges
+Defined role based access control. Certain data are viewable controllable by certain people.
+
+#### User Security & Privacy
+
+#### Log Activity
+
+#### Control Access
