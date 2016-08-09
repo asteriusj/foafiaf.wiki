@@ -181,6 +181,8 @@ Access information about entities and append new information
 #### Extend and Compare
 Be able to upload my contact list to CRM, have map sugegst contacts in CRM that I should connect with (also LinkedIn, Twitter, Facebook, etc)
 
+#### Relationship Finder
+
 
 ### Knowledge Discovery
 Network analysis knowledge discovery methodology to analyze the relationship among nodes (e.g., people)
