@@ -31,6 +31,8 @@ Increase source of information and capacity to capture new community data.
 
 #### Capture Stakeholder Roles, Entities, Commitments
 Collect confirmation of shared values in conversations and meetings with graph entities
+* Ability for Steering Committee member to access and add to notes about NM entities
+* Ability to enter form(s) to review and append notes and tags attached to stakeholder entities
 
 #### Import CRM Linked Data
 Ability to import sheets of contact data from CRM and import them into Network Map as translated LInked Data Datasets
@@ -41,6 +43,7 @@ Ability to import sheets of contact data from CRM and import them into Network M
 Ability to manage network entity data in CRM and export contact list sheets
 
 ### Export Projects and Tasks from PM System
+Ability to manage projects and tasks in PM and export list sheets
 
 ### Import Projects and Tasks from CSV
 Ability to import sheets of projects an tasks into the Network Map as translated LInked Data datasets
@@ -69,8 +72,28 @@ Ability to enable contacts to view and update their CRM data and FOAF profile, d
 Data organization usually happens based on certain rules. These rules are defined by the organization.
 
 #### Manage Linked Data Groups & Categories
-#### View, Modify or Remove Linkkd Data
+* Ability to manage Linked Data Groups, Categories & Tags
+* Ability to associate Linked Data Entities with Grousp, Categories and Tags
+
+#### Associate Linked Data Entities with Groups, Categories and Tags
+
+#### View, Modify or Remove Linked Data
+
 #### Append and Enhance Linked Data
+
+#### Import Linked Data via SPARQL results
+
+#### Append and Enhance Linked Data
+* Ability to picture of people I need to talk to. Keep notes on meetings aligned with entities.
+
+#### Combine and Resolve Linked Dataset files
+Allow users / administrators to select multiple independent RDF Datasets to be combined into a single dataset with differences in entities information resolved  and combined.
+* Ability to Define Linked Data Entity Types Supported
+* Ability to Establish Resolution Rules for Linked Data Entities
+* Ability to Resolve Diffs between Entities of Same RDF Type
+* Ability to Create SameAs References and Relations
+* Ability to Enable Multiple Input File Processing
+* Ability to Enable Single Linked Data File Output
 
 
 ## Sharing Information
