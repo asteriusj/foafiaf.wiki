@@ -2,8 +2,8 @@
 ___Reasons to use Resource Description Framework semantic frameworks?___
 
 1. Data Integration / Information Exchange 
-    a. Not just a technical problem, it is a social problem
-    b. We must agree on what it means, what is the semantic contextual meaning?
+    a) Not just a technical problem, it is a social problem
+    b) We must agree on what it means, what is the semantic contextual meaning?
 2. Most data system cannot accept any arbitrary data 
     a. The data schemes must first allow specific data type and relationship meaning
     b. Ancestory.com allow multiple day of birth data but typical CRM does not
