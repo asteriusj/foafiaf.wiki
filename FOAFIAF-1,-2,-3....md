@@ -11,8 +11,8 @@ ___The road to future possible is 3 steps___
     * merge entities and relationships
     * visualize graphs and node details
 3. Use Knowledge
-    a. append Open Linked Data
-    b. semantic search queries
-    c. find relationship connections between entities
-    d. connect with text and voice services
+    * append Open Linked Data
+    * semantic search queries
+    * find relationship connections between entities
+    * connect with text and voice services
 
