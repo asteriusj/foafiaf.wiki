@@ -22,6 +22,9 @@ http://cytoscape.org/
 http://graphalchemist.github.io/Alchemy/#/
 https://www.elastic.co/
 
+## JS tools
+https://www.w3.org/community/rdfjs/wiki/Comparison_of_RDFJS_libraries
+
 ## Ontologies
 ### An organization ontology 
 https://www.w3.org/TR/2012/WD-vocab-org-20120405/
