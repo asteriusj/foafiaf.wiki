@@ -3,6 +3,8 @@
 ## Open Linked Data
 http://linkeddata.org/faq
 http://www.linkeddatatools.com/
+https://www.w3.org/wiki/SweoIG/TaskForces/CommunityProjects/LinkingOpenData
+http://tinkerpop.apache.org/
 
 ## RDF Validator Converters Convertors
 http://rdfvalidator.mybluemix.net/
@@ -10,6 +12,9 @@ http://rdf-translator.appspot.com/
 
 ## JSON-LD Playground
 http://json-ld.org/playground/
+
+## RelFinder
+http://www.visualdataweb.org/relfinder/relfinder.php
 
 ## WebVowl
 http://vowl.visualdataweb.org/webvowl.html
@@ -51,35 +56,7 @@ http://linkedmodel.org/vocab/industry-codes/VOCAB_sic.ttl
 http://www.linkedmodel.org/doc/2015/SCHEMA_dtype-v1.2
 
 
-# Useful tools and references
-
-Linked Data
-https://www.w3.org/wiki/SweoIG/TaskForces/CommunityProjects/LinkingOpenData
-
-RDF Validator and Converter
-http://rdfvalidator.mybluemix.net/
-
-JSON-LD Playground
-http://json-ld.org/playground/
-
-RDF Translator
-http://rdf-translator.appspot.com/
-
-RelFinder
-http://www.visualdataweb.org/relfinder/relfinder.php
-
-WebVowl
-http://vowl.visualdataweb.org/webvowl.html
-https://github.com/VisualDataWeb/WebVOWL
-
-JavaScript Graph Visualization
-http://visjs.org/
-https://d3js.org/
-http://cytoscape.org/
-http://graphalchemist.github.io/Alchemy/#/
-https://www.elastic.co/
-
-Others
+## Others
 
 http://gog.orientdb.com/index.html
 https://www.visualthesaurus.com/app/view
