@@ -9,9 +9,10 @@
 * http://tinkerpop.apache.org/
 * https://ibm-graph-docs.ng.bluemix.net/index.html
 
-## RDF Validator Converters Convertors
+## RDF Validator Converters
 * http://rdfvalidator.mybluemix.net/
 * http://rdf-translator.appspot.com/
+* http://mowl-power.cs.man.ac.uk:8080/converter/
 
 ## JSON-LD Playground
 * http://json-ld.org/playground/
