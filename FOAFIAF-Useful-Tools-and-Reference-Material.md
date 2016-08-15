@@ -34,6 +34,10 @@
 * https://www.w3.org/community/rdfjs/wiki/Comparison_of_RDFJS_libraries
 
 ## Ontologies
+
+### THE Ontology for FOAFIAF visualization - a WIP
+* http://vowl.visualdataweb.org/webvowl/index.html#iri=https://foafiaf-asteriusj.c9users.io/owl/foafiaf.rdf
+
 ### An organization ontology 
 * https://www.w3.org/TR/2012/WD-vocab-org-20120405/
 	    
@@ -59,8 +63,8 @@
 * http://www.linkedmodel.org/doc/2015/SCHEMA_dtype-v1.2
 
 
-## Others
-
+## Other stuff
+* http://www.easyrdf.org/examples
 * http://gog.orientdb.com/index.html
 * https://www.visualthesaurus.com/app/view
 * http://visuwords.com/graph
