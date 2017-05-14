@@ -43,10 +43,17 @@ Ability to add meeting and events as Linked Data elements with location and date
 * Ability to add calendar event data as Linked Data entities (ala timetonote)
 * Ability to add Linked Data relationships for calendar event with social graph entities
 
-#### Capture Issues and Activities
-Collect issues and activities attached to contacts and organizations in the network. Have form based review and append of projects and tasks (ala timetonote) attached to contacts and organizations in the network.
-* Ability to add issue and issue activity data as Linked Data entities
-* Ability to add issues as related Linked Data entities with social graph entities
+### Capture Issues and Actions
+Collect Issues and Actions attached to contacts and organizations in the network
+#### Add Issues and Actions as Linked Data entities	
+* Ability to add issue and issue activity data as Linked Data entities														
+#### Add Issues and Actions as Linked Data entities					
+##### Add Issues as related entities	
+* Ability to add issues as related Linked Data entities with social graph entities										
+#### Access entity data from master dataset for Issues and Actions					
+##### Retrieve Activity entity data from Google Sheets master dataset																
+##### Save Activity entity data in Google Sheets master dataset														
+##### Find Activity entity data from Google Sheets master dataset
 
 #### Update FOAF Profiles
 Ability to enable contacts to view and update their CRM data and FOAF profile, determine what is published or not
