@@ -9,7 +9,7 @@ ___Reasons to use Resource Description Framework semantic frameworks?___
     * Ancestory.com allow multiple day of birth data but typical CRM does not
     * With a graph structure rather than a table or database schemes, 
     * Can add arbitrary multiple and imprecise data to an object or entity without affecting to rest of the information about the entity
-3. RDF system of graph data can be intermingled others
+3. RDF systems of graph data can be intermingled 
     * Common elements resolved, compared and potentially combined.
 4. Model supports notion of accretion of information
     * Predicate expression increased accuracy with addition of new information… 
