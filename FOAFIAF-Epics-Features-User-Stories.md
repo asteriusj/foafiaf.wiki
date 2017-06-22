@@ -90,7 +90,7 @@ Enable Single Linked Data File Output
 * Ability to Enable Single Linked Data File Output
 ### Web and Mobile Accessibility	
 Users have ability for the Website to be Accessible Both for People with Disabilities and for Users of Mobile Devices 
-* Ability for a Website to Accessible Both for People with Disabilities and for Users of Mobile Devices Accessible via smartphone Ability for a Website to Accessible Both for People with Disabilities and for Users of Mobile Devices http://www.w3.org/WAI/mobile/overlap.html 
+* Ability for a Website to Accessible Both for People with Disabilities and for Users of Mobile Devices Accessible via smartphone 
 *Ability for a Website to Accessible Both for People with Disabilities and for Users of Mobile Devices http://www.w3.org/WAI/mobile/overlap.html
 #### Mobile First Framework	
 Ability to use a Mobile First HTML, CSS, and JS framework for developing responsive web applications
@@ -100,7 +100,7 @@ Ability to use a Mobile First HTML, CSS, and JS framework for developing respons
 I want So that 
 * Ability to adhere to and support the Americans with Disabilities Act and Section 508 of the Rehabilitation Act Amendments of 1998 Requirements and Responsibilities
 ### User Security & Privacy	
-Ability for users to use single sign in as a mechanism for both authentication and authorization that leverage their existing social platform identities. This category of capabilities helps in enforcement of access privileges and other security policies. Quality of Service Layer: Access Controller
+* Ability for users to use single sign in as a mechanism for both authentication and authorization that leverage their existing social platform identities. This category of capabilities helps in enforcement of access privileges and other security policies. Quality of Service Layer: Access Controller
 #### Social Sign-In	
 As a Network Map User 
 I want the Ability for existing users to sign into the site with credentials from Facebook, Twitter, LinkedIn, Instagram, Google and Microsoft social accounts https://en.wikipedia.org/wiki/Social_login
